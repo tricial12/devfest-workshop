@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTools MCP - Google DevFest Workshop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">DevFest Workshop</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="gdg-devfest.html">GDG & DevFest</a></li>
+                <li><a href="devtools-mcp.html" class="active">DevTools MCP</a></li>
+                <li><a href="about.html">关于我</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 页面头部 -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Chrome DevTools MCP Server</h1>
+            <p class="page-subtitle">探索开发工具与 AI 模型的创新结合</p>
+        </div>
+    </section>
+
+    <!-- 主要内容 -->
+    <main class="container">
+        <section class="content-section">
+            <h2 class="section-title">什么是 Chrome DevTools MCP Server？</h2>
+            <div class="content-text">
+                <p>Chrome DevTools MCP Server 是一个创新的工具，它将 Chrome DevTools 的强大功能与 Model Context Protocol (MCP) 相结合。MCP 是一种标准化的协议，允许 AI 模型与外部工具和系统进行安全、结构化的交互。</p>
+                <p>通过 DevTools MCP Server，开发者可以让 AI 助手直接与 Chrome DevTools 交互，执行调试、性能分析、DOM 操作等任务，从而极大地提升开发效率和问题解决能力。</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">核心特性</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>调试支持</h3>
+                    <p>AI 可以直接访问 DevTools 的调试功能，帮助诊断和修复问题</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>性能分析</h3>
+                    <p>自动化性能分析和优化建议，识别性能瓶颈</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>DOM 操作</h3>
+                    <p>通过 AI 指令直接修改页面元素和样式</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>网络监控</h3>
+                    <p>实时监控网络请求，分析 API 调用和响应</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛠️</div>
+                    <h3>控制台集成</h3>
+                    <p>执行 JavaScript 代码，测试和验证功能</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <h3>安全访问</h3>
+                    <p>通过 MCP 协议确保安全、可控的工具访问</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">工作原理</h2>
+            <div class="content-text">
+                <p>DevTools MCP Server 的工作流程如下：</p>
+                <div class="workflow">
+                    <div class="workflow-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>建立连接</h3>
+                            <p>AI 客户端通过 MCP 协议连接到 DevTools MCP Server</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>发现工具</h3>
+                            <p>Server 向 AI 客户端公开可用的 DevTools 功能和资源</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>执行操作</h3>
+                            <p>AI 客户端发送请求，Server 执行相应的 DevTools 操作</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>返回结果</h3>
+                            <p>Server 将操作结果返回给 AI 客户端，用于进一步分析</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">应用场景</h2>
+            <div class="content-text">
+                <p>DevTools MCP Server 可以在多种场景下发挥作用：</p>
+                <ul class="scenario-list">
+                    <li><strong>自动化调试</strong>：AI 助手自动分析错误日志，定位问题并提供修复建议</li>
+                    <li><strong>性能优化</strong>：自动检测性能问题，提出优化方案并协助实施</li>
+                    <li><strong>响应式设计</strong>：快速测试不同设备和视口下的页面表现</li>
+                    <li><strong>API 测试</strong>：监控和分析网络请求，验证 API 行为</li>
+                    <li><strong>可访问性检查</strong>：自动检测可访问性问题并提供改进建议</li>
+                    <li><strong>代码审查</strong>：结合运行时行为分析，提供更全面的代码审查</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">技术架构</h2>
+            <div class="content-text">
+                <p>DevTools MCP Server 基于以下技术构建：</p>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <h3>Chrome DevTools Protocol (CDP)</h3>
+                        <p>与 Chrome DevTools 通信的核心协议</p>
+                    </div>
+                    <div class="tech-item">
+                        <h3>Model Context Protocol (MCP)</h3>
+                        <p>标准化 AI 模型与工具交互的协议</p>
+                    </div>
+                    <div class="tech-item">
+                        <h3>WebSocket</h3>
+                        <p>实时双向通信机制</p>
+                    </div>
+                    <div class="tech-item">
+                        <h3>JSON-RPC</h3>
+                        <p>结构化远程过程调用协议</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Google DevFest Workshop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
